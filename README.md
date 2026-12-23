@@ -26,3 +26,5 @@ Spotify's terms discourage modifying its client; use at your own risk.
 
 ## License
 MIT. See `LICENSE`.
+
+It is free and does not come with all the feature's discord iamlog for any help.
