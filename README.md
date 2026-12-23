@@ -28,3 +28,6 @@ Spotify's terms discourage modifying its client; use at your own risk.
 MIT. See `LICENSE`.
 
 It is free and does not come with all the feature's discord iamlog for any help.
+<img width="1439" height="1079" alt="image" src="https://github.com/user-attachments/assets/b01705f1-b39e-404e-9c1d-4d7e79928e1e" />
+
+<img width="1435" height="1079" alt="image" src="https://github.com/user-attachments/assets/8311dbc6-db2a-4ca4-8420-12e863d820af" />
